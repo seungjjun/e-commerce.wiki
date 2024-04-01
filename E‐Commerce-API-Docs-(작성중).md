@@ -26,7 +26,7 @@ GET /products
 
 ## Endpoint
 
-GET /products/{id}
+GET /products/{productId}
 
 ## Request
 
