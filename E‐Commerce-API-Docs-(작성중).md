@@ -152,6 +152,7 @@ HTTP Status Code | Description
 	    &quot;unit_price&quot; : 54000,
 	    &quot;total_price&quot; : 108000
    },
+   &quot;ordered_at&quot; : "2024-04-02 13:00:00"
    &quot;total_price&quot; : 108000,
    &quot;status&quot; : &quot;COMPLETED&quot;
 }
