@@ -1,7 +1,9 @@
 <h1>상품 리스트 조회 API</h1>
 <p>상품 목록을 얻는다. 상품 목록에는 간소화된 정보만 포함된다.</p>
 <h2>Endpoint</h2>
-<p>GET /products</p>
+
+**`GET /products`**
+
 <h2>Request</h2>
 <h2>Response</h2>
 <pre><code class="language-java">{
@@ -25,7 +27,9 @@ HTTP Status Code | Description
 <h1>상품 상세 조회 API</h1>
 <p>요청한 상품의 상세 정보를 얻는다.</p>
 <h2>Endpoint</h2>
-<p>GET /products/{productId}</p>
+
+**`GET /products/{productId}`**
+
 <h2>Request</h2>
 <h2>Response</h2>
 <pre><code class="language-java">{
@@ -50,9 +54,9 @@ HTTP Status Code | Description
 <h1>잔액 충전 API</h1>
 <p>요청한 사용자의 포인트를 충전한다.</p>
 <h2>Endpoint</h2>
-<ul>
-<li>PATCH /accounts/{userId}/charge</li>
-</ul>
+
+**`PATCH /accounts/{userId}/charge`**
+
 <h2>Request</h2>
 <pre><code class="language-java">{
    &quot;amount&quot; : 5000
@@ -81,7 +85,9 @@ HTTP Status Code | Description
 <p>특정 사용자 잔액 얻는다.</p>
 <p>특정 사용자의 id값이 url에 노출되지 않도록 실 서비스에선 인증된 사용자의 Authorization 객체로 사용자를 식별한다.</p>
 <h2>Endpoint</h2>
-<p>GET /accounts/{userId}/balance</p>
+
+**`GET /accounts/{userId}/balance`**
+
 <h2>Request</h2>
 <h2>Response</h2>
 <pre><code class="language-java">{
@@ -105,7 +111,9 @@ HTTP Status Code | Description
 
 <h1>주문 API</h1>
 <h2>Endpoint</h2>
-<p>POST /orders/{userId}</p>
+
+**`POST /orders/{userId}`**
+
 <h2>Request</h2>
 <pre><code class="language-java">{
    &quot;receiver&quot; : {
@@ -163,7 +171,9 @@ HTTP Status Code | Description
 
 <h1>결제 API</h1>
 <h2>Endpoint</h2>
-<p>POST /payments</p>
+
+**`POST /payments`**
+
 <h2>Request</h2>
 <pre><code class="language-java">{
    &quot;orderId&quot; : 1,
@@ -196,7 +206,9 @@ HTTP Status Code | Description
 
 <h1>인기 판매 상품 조회 API</h1>
 <h2>Endpoint</h2>
-<p>GET /products/popular</p>
+
+**`GET /products/popular`**
+
 <h2>Request</h2>
 <h2>Response</h2>
 <pre><code class="language-java">{
