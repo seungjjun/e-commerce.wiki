@@ -145,13 +145,6 @@ HTTP Status Code | Description
       &quot;address&quot; : 서울시 송파구,
       &quot;phoneNumber&quot; : 01012345678
    },
-   &quot;product&quot; : {
-	    &quot;id&quot; : 1,
-	    &quot;name&quot; : &quot;후드티&quot;
-	    &quot;quantity&quot; : 2,
-	    &quot;unit_price&quot; : 54000,
-	    &quot;total_price&quot; : 108000
-   },
    &quot;ordered_at&quot; : "2024-04-02 13:00:00"
    &quot;total_price&quot; : 108000,
    &quot;status&quot; : &quot;COMPLETED&quot;
