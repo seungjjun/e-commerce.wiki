@@ -110,6 +110,9 @@ HTTP Status Code | Description
 </ul>
 
 <h1>주문 API</h1>
+
+<p>특정 사용자가 요청한 상품을 모두 주문한다.</p>
+
 <h2>Endpoint</h2>
 
 **`POST /orders/{userId}`**
