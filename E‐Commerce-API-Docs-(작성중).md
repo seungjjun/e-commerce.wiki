@@ -184,7 +184,7 @@ HTTP Status Code | Description
    &quot;transactionId&quot; : 1, (미정)
    &quot;message&quot; : &quot;결제가 완료되었습니다.&quot;,
    &quot;status&quot; : &quot;SUCCESS&quot;,
-   &quot;paymentAt&quot; : &quot;2024-04-02 13:00:00&quot;
+   &quot;paidAt&quot; : &quot;2024-04-02 13:00:00&quot;
 }
 </code></pre>
 <h3>HTTP Status Code</h3>
