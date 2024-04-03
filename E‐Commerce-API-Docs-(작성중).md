@@ -174,8 +174,8 @@ HTTP Status Code | Description
 <h2>Request</h2>
 <pre><code class="language-java">{
    &quot;orderId&quot; : 1,
-   &quot;amount&quot; 54000,
-   
+   &quot;amount&quot; : 54000,
+   &quot;paymentMethod&quot; : &quot;CARD&quot;
 }
 
 </code></pre>
@@ -184,7 +184,7 @@ HTTP Status Code | Description
    &quot;transactionId&quot; : 1, (미정)
    &quot;message&quot; : &quot;결제가 완료되었습니다.&quot;,
    &quot;status&quot; : &quot;SUCCESS&quot;,
-   &quot;paymentDate&quot; : 2024-04-02T13:00:00
+   &quot;paymentAt&quot; : &quot;2024-04-02 13:00:00&quot;
 }
 </code></pre>
 <h3>HTTP Status Code</h3>
