@@ -223,3 +223,86 @@ HTTP Status Code | Description
 HTTP Status Code | Description
 -- | --
 200 OK | 인기 판매 상품 리스트를 정상적으로 불러옴
+
+<h1>장바구니 조회 API</h1>
+<h2>Endpoint</h2>
+
+**`GET /cart-items`**
+
+<h2>Request</h2>
+<h2>Response</h2>
+<pre><code class="language-java">{
+   &quot;cartItems&quot; : [
+      {
+         &quot;cartItemId&quot; : 1L,
+         &quot;product&quot; : {
+            &quot;id&quot; : 1L,
+            &quot;name&quot; : &quot;후드티&quot;,
+            &quot;thumbnail&quot; : &quot;url&quot;
+         },
+         &quot;unitPrice&quot; : 25000,
+         &quot;quantity&quot; : 2,
+         &quot;totalPrice&quot; 50000
+      } ...
+   ],
+   &quot;totalPrice&quot; : 50000
+}
+</code></pre>
+<h3>HTTP Status Code</h3>
+
+HTTP Status Code | Description
+-- | --
+200 OK | 장바구니 상품들을 정상적으로 불러옴
+
+<h1>장바구니 추가 API</h1>
+<h2>Endpoint</h2>
+
+**`POST /carts-items/{userId}`**
+
+<h2>Request</h2>
+<pre><code class="language-java">{
+   &quot;cartItems&quot; : [
+      {
+         &quot;itemId&quot; : 1L,
+         &quot;quantity&quot; : 2
+      },
+      {
+         &quot;itemId&quot; : 2L,
+         &quot;quantity&quot; : 1
+      } ...
+   ]
+}
+</code></pre>
+<h2>Response</h2>
+<pre><code class="language-java">{
+   &quot;message&quot; : &quot;SUCCESS&quot;
+}
+</code></pre>
+<h3>HTTP Status Code</h3>
+
+HTTP Status Code | Description
+-- | --
+201 Created | 선택한 상품을 장바구니에 정상적으로 추가함
+404 Not Found | 선택한 상품을 찾지 못했을 경우 실패
+
+<h1>장바구니 삭제 API</h1>
+<h2>Endpoint</h2>
+
+**`DELETE or POST /cart-items/{userId}`**
+
+<h2>Request</h2>
+<pre><code class="language-java">{
+   &quot;cartItemIdList&quot; : [1, 2]
+}
+</code></pre>
+<h2>Response</h2>
+<pre><code class="language-java">{
+   &quot;message&quot; : &quot;SUCCESS&quot; 
+}
+</code></pre>
+<h3>HTTP Status Code</h3>
+
+HTTP Status Code | Description
+-- | --
+200 OK | 선택한 장바구니 상품을 정상적으로 삭제함
+400 Bad Request | 장바구니에 존재하지 않는 상품을 삭제하려는 경우 실패
