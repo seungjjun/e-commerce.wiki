@@ -133,7 +133,8 @@ HTTP Status Code | Description
          &quot;id&quot; : 2,
          &quot;quantity&quot; : 1
       } ...
-   ]
+   ],
+   &quot;paymentAmount&quot; : 68000
 }
 
 </code></pre>
@@ -145,9 +146,9 @@ HTTP Status Code | Description
       &quot;address&quot; : 서울시 송파구,
       &quot;phoneNumber&quot; : 01012345678
    },
-   &quot;ordered_at&quot; : "2024-04-02 13:00:00"
-   &quot;total_price&quot; : 108000,
+   &quot;payAmount&quot; : 108000m
    &quot;status&quot; : &quot;COMPLETED&quot;
+   &quot;ordered_at&quot; : "2024-04-02 13:00:00"
 }
 
 </code></pre>
