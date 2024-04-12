@@ -1,3 +1,3 @@
 # ERD
 
-<img width="826" alt="image" src="https://github.com/seungjjun/e-commerce/assets/104769120/84508e4a-f10b-4957-93fc-8a44e176e1f8">
+<img width="820" alt="image" src="https://github.com/seungjjun/e-commerce/assets/104769120/6cce8492-c613-44ef-99a0-66f2c7dd5323">
