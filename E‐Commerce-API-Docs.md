@@ -1,3 +1,9 @@
+<h1>Swagger API Docs</h1>
+
+<img width="800" alt="image" src="https://github.com/seungjjun/e-commerce/assets/104769120/dbec503f-ccf0-4096-a43d-49b87b08f434">
+
+---
+
 <h1>상품 리스트 조회 API</h1>
 <p>상품 목록을 얻는다. 상품 목록에는 간소화된 정보만 포함된다.</p>
 <h2>Endpoint</h2>
